@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui" { theme: false };
+
+/* NOTE: THEMES */
+@plugin "./latte.ts";
+@plugin "./mocha.ts";
+
+@plugin '@egoist/tailwindcss-icons' {
+	scale: 1.2;
+}

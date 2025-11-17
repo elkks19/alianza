@@ -1,0 +1,4 @@
+import { DB } from "@models/index";
+import Pocketbase from "pocketbase";
+
+export const pb = new Pocketbase(import.meta.env.VITE_POCKETBASE_URL) as DB;
